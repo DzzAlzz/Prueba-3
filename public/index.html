@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormuEva</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+<header>
+    <h1>FormuEva</h1>
+</header>
+
+<main>
+
+    <section class="contenedor">
+
+        <h2>Formulario</h2>
+
+        <form id="formulario">
+
+            <div class="grupo">
+                <label>Nombre</label>
+                <input type="text" id="nombre">
+                <small id="errorNombre"></small>
+            </div>
+            <div class="grupo">
+                <label>Correo</label>
+                <input type="email" id="correo">
+                <small id="errorCorreo"></small>
+            </div>
+            <div class="grupo">
+                <label>Teléfono</label>
+                <input type="text" id="telefono">
+                <small id="errorTelefono"></small>
+            </div>
+            <div class="grupo">
+                <label>Mensaje</label>
+                <textarea id="mensaje"></textarea>
+                <small id="errorMensaje"></small>
+            </div>
+            <button type="submit" id="btnGuardar">
+                Guardar
+            </button>
+            <button type="button" id="btnLimpiar">
+                Limpiar
+            </button>
+
+        </form>
+
+        <div id="resultado"></div>
+
+    </section>
+</main>
+<script src="js/script.js"></script>
+
+</body>
+</html>
