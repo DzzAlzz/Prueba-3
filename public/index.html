@@ -13,41 +13,65 @@
 </header>
 
 <main>
-    
+
     <section class="contenedor">
 
         <h2>Formulario</h2>
 
-        <form id="formulario">
+        <form id="formulario" action="/guardar" method="POST">
 
-            <div class="grupo">
-                <label>Nombre</label>
-                <input type="text" id="nombre">
-                <small id="errorNombre"></small>
-            </div>
-            <div class="grupo">
-                <label>Correo</label>
-                <input type="email" id="correo">
-                <small id="errorCorreo"></small>
-            </div>
-            <div class="grupo">
-                <label>Teléfono</label>
-                <input type="text" id="telefono">
-                <small id="errorTelefono"></small>
-            </div>
-            <div class="grupo">
-                <label>Mensaje</label>
-                <textarea id="mensaje"></textarea>
-                <small id="errorMensaje"></small>
-            </div>
-            <button type="submit" id="btnGuardar">
-                Guardar
-            </button>
-            <button type="button" id="btnLimpiar">
-                Limpiar
-            </button>
+    <div class="grupo">
+        <label for="nombre">Nombre</label>
+        <input
+            type="text"
+            id="nombre"
+            name="nombre"
+        >
+        <small id="errorNombre"></small>
+    </div>
 
-        </form>
+    <div class="grupo">
+        <label for="correo">Correo</label>
+        <input
+            type="email"
+            id="correo"
+            name="correo"
+        >
+        <small id="errorCorreo"></small>
+    </div>
+
+    <div class="grupo">
+        <label for="telefono">Teléfono</label>
+        <input
+            type="text"
+            id="telefono"
+            name="telefono"
+        >
+        <small id="errorTelefono"></small>
+    </div>
+
+    <div class="grupo">
+        <label for="mensaje">Mensaje</label>
+        <textarea
+            id="mensaje"
+            name="mensaje"
+        ></textarea>
+        <small id="errorMensaje"></small>
+    </div>
+    
+    <div class="botones">
+        <button type="submit" id="btnGuardar">
+            Guardar
+        </button>
+
+        <button type="reset" id="btnLimpiar">
+            Limpiar
+        </button>
+    </div>
+
+    <p id="resultado"></p>
+
+</form>
 
         <div id="resultado"></div>
 
